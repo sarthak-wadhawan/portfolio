@@ -5,7 +5,8 @@ A single-page portfolio built with Next.js, React, TypeScript, and CSS, featurin
 
 Index is my portfolio for web development, machine learning, and market research projects. Built with Next.js, React, TypeScript, and CSS. [Live Link](YOUR_LIVE_URL)
 
-![Index logo](app/icon.svg)
+<img src="app/icon.svg" alt="Index logo" width="64"><br/>
+
 
 ### Functionality
 
