@@ -149,7 +149,7 @@ export default function Home() {
             <a href={email}>sarthakwadhawan@gmail.com</a>
           </div>
           <a className="download-link" href={resume} download="Sarthak_Wadhawan_Resume.pdf">
-            Download résumé <Arrow />
+            Résumé <Arrow />
           </a>
         </footer>
       </main>
