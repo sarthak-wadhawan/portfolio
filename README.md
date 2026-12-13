@@ -5,7 +5,7 @@ A single-page portfolio built with Next.js, React, TypeScript, and CSS, featurin
 
 Index is my portfolio for web development, machine learning, and market research projects. Built with Next.js, React, TypeScript, and CSS. [Live Link](https://portfolio-hazel-five-37.vercel.app/)
 
-<img src="app/icon.svg" alt="Index logo" width="300" target = ""><br/>
+<img src="app/icon.svg" alt="Index logo" width="300" ><br/>
 
 
 ### Functionality
