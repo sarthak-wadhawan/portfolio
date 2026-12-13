@@ -1,6 +1,3 @@
-# Sarthak Wadhawan Portfolio
-
-A single-page portfolio built with Next.js, React, TypeScript, and CSS, featuring custom SVG previews, live project demos, and a downloadable résumé.
 # Index
 
 Index is my portfolio for web development, machine learning, and market research projects. Built with Next.js, React, TypeScript, and CSS. [Live Link](https://portfolio-hazel-five-37.vercel.app/)
