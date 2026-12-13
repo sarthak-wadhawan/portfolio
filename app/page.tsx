@@ -32,7 +32,7 @@ const experience = [
   },
   {
     company: "Tech Mahindra",
-    role: "Software Engineer Intern",
+    role: "Software Engineer",
     dates: "Jan–Aug 2022",
     description: "Built an internal Python and SQL Server tool to consolidate workload and performance data.",
   },
