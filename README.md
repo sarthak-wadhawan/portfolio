@@ -10,7 +10,7 @@ Index is my portfolio for web development, machine learning, and market research
 Index lets visitors
 
 - Browse projects with custom SVG previews and short descriptions.
-- Open a live demo, browse the source code, or view a project screenshot.
+- Open a live demo or browse the source code on GitHub.
 - Read about my experience and find my GitHub and LinkedIn profiles.
 - View or download my résumé as a PDF.
 
@@ -22,7 +22,7 @@ Index lets visitors
 
 ### System Design
 
-Next.js reads the project list from `data/projects.ts` and generates the portfolio page at build time. Vercel serves the page alongside the SVGs, screenshots, and résumé in `public/`. When a commit reaches the branch connected to Vercel, it triggers a new build.
+Next.js reads the project list from `data/projects.ts` and generates the portfolio page at build time. Vercel serves the page alongside the SVGs and résumé in `public/`. When a commit reaches the branch connected to Vercel, it triggers a new build.
 
 | File or folder | Purpose |
 | --- | --- |
@@ -31,7 +31,6 @@ Next.js reads the project list from `data/projects.ts` and generates the portfol
 | `app/globals.css` | Defines the monochrome theme and responsive layout |
 | `data/projects.ts` | Stores the project list in display order |
 | `public/previews/` | Stores the SVG project previews |
-| `public/screenshots/` | Stores screenshots linked from the project cards |
 | `public/resume.pdf` | Serves the résumé for viewing and downloading |
 
 ### Technologies Used
@@ -70,9 +69,9 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ### How to Add Your Own Projects
 
-**Step 1 — Add the preview and screenshot**
+**Step 1 — Add the preview**
 
-Put your SVG in `public/previews/`. If you have a screenshot, put it in `public/screenshots/`.
+Put your SVG in `public/previews/`.
 
 **Step 2 — Add an entry to `data/projects.ts`**
 
@@ -86,11 +85,10 @@ Add an object to the `projects` array. Give it a unique `id` and place it where 
   repository: "https://github.com/your-username/my-project",
   demo: "https://your-project.example.com",
   preview: "/previews/my-project.svg",
-  screenshot: "/screenshots/my-project.webp",
 },
 ```
 
-The `demo` and `screenshot` fields are optional. Remove either field if you don’t have a URL or screenshot for it. Asset paths start with `/previews/` or `/screenshots/` because Next.js serves `public/` from the site root.
+The `demo` field is optional. If you omit it, the preview links to the GitHub repository. Preview paths start with `/previews/` because Next.js serves `public/` from the site root.
 
 **Step 3 — Check the project and push**
 

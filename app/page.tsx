@@ -81,14 +81,9 @@ function ProjectCard({ project, eager }: { project: Project; eager: boolean }) {
         </h3>
       </NewTabLink>
       <p>{project.description}</p>
-      {(project.demo || project.screenshot) && (
-        <div className="project-links">
-          {project.demo && <NewTabLink href={project.repository} aria-label={`${project.title} on GitHub`}>GitHub</NewTabLink>}
-          {project.screenshot && (
-            <NewTabLink href={project.screenshot} aria-label={`${project.title} screenshot`}>Screenshot</NewTabLink>
-          )}
-        </div>
-      )}
+      <div className="project-links">
+        <NewTabLink href={project.repository} aria-label={`${project.title} on GitHub`}>GitHub</NewTabLink>
+      </div>
     </article>
   );
 }

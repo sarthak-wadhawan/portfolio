@@ -5,7 +5,6 @@ export type Project = {
   repository: string;
   demo?: string;
   preview: string;
-  screenshot?: string;
 };
 
 export const projects: Project[] = [
@@ -16,7 +15,6 @@ export const projects: Project[] = [
     repository: "https://github.com/sarthak-wadhawan/squirrel",
     demo: "https://seer-web-woad.vercel.app/",
     preview: "/previews/squirrel.svg",
-    screenshot: "/screenshots/squirrel.webp",
   },
   {
     id: "atlas",
@@ -25,7 +23,6 @@ export const projects: Project[] = [
     repository: "https://github.com/sarthak-wadhawan/atlas",
     demo: "https://atlas-ten-bay.vercel.app/",
     preview: "/previews/atlas.svg",
-    screenshot: "/screenshots/atlas.webp",
   },
   {
     id: "onyx",
@@ -34,7 +31,6 @@ export const projects: Project[] = [
     repository: "https://github.com/sarthak-wadhawan/onyxchess",
     demo: "https://onyxchessweb.vercel.app/",
     preview: "/previews/onyx.svg",
-    screenshot: "/screenshots/onyx.webp",
   },
   {
     id: "genius",
@@ -43,7 +39,6 @@ export const projects: Project[] = [
     repository: "https://github.com/sarthak-wadhawan/genius",
     demo: "https://genius-navy-zeta.vercel.app/",
     preview: "/previews/genius.svg",
-    screenshot: "/screenshots/genius.webp",
   },
   {
     id: "sans-comic",
@@ -52,14 +47,20 @@ export const projects: Project[] = [
     repository: "https://github.com/sarthak-wadhawan/sans-comic",
     demo: "https://sanscomic.netlify.app/",
     preview: "/previews/sans-comic.svg",
-    screenshot: "/screenshots/sans-comic.webp",
+  },
+  {
+    id: "whisper",
+    title: "Whisper",
+    description: "A chat app for direct and group messages, with inline replies, reactions, and read receipts.",
+    repository: "https://github.com/sarthak-wadhawan/whisper",
+    demo: "https://whisper-orcin-sigma.vercel.app/",
+    preview: "/previews/whisper.svg",
   },
   {
     id: "ml-scratch",
     title: "ML Scratch",
-    description: "Python implementations of regression, decision trees, discriminant analysis, and neural networks.",
+    description: "Machine learning from scratch in Python, including regression, decision trees, and neural networks.",
     repository: "https://github.com/sarthak-wadhawan/ml-scratch",
     preview: "/previews/ml-scratch.svg",
-    screenshot: "/screenshots/ml-scratch.webp",
   },
 ];
