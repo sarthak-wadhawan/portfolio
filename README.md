@@ -2,7 +2,7 @@
 
 Index is my portfolio for web development, machine learning, and market research projects. Built with Next.js, React, TypeScript, and CSS. [Live Link](https://portfolio-hazel-five-37.vercel.app/)
 
-<img src="app/index.png" alt="Index logo" width="300" ><br/>
+<img src="index.png" alt="Index logo" width="300" ><br/>
 
 
 ### Functionality
