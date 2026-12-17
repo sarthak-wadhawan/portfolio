@@ -14,12 +14,6 @@ Index lets visitors
 - Read about my experience and find my GitHub and LinkedIn profiles.
 - View or download my résumé as a PDF.
 
-### Demo
-
-1. Open the portfolio and scroll to **Projects**.
-2. Select a project preview to open its live demo. Projects without a demo link go to GitHub.
-3. Select **Résumé** in the header or footer to open the PDF in a new tab using your browser’s PDF viewer.
-
 ### System Design
 
 Next.js reads the project list from `data/projects.ts` and generates the portfolio page at build time. Vercel serves the page alongside the SVGs and résumé in `public/`. When a commit reaches the branch connected to Vercel, it triggers a new build.
