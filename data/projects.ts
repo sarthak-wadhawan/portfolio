@@ -43,7 +43,7 @@ export const projects: Project[] = [
   {
     id: "sans-comic",
     title: "Sans Comic",
-    description: "A storefront prototype for browsing Marvel comics and adding issues to a cart.",
+    description: "A storefront prototype for shopping comics from Marvel, DC, and more; using Metron API",
     repository: "https://github.com/sarthak-wadhawan/sans-comic",
     demo: "https://sanscomic.netlify.app/",
     preview: "/previews/sans-comic.svg",

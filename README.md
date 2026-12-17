@@ -18,7 +18,7 @@ Index lets visitors
 
 1. Open the portfolio and scroll to **Projects**.
 2. Select a project preview to open its live demo. Projects without a demo link go to GitHub.
-3. Select **Résumé** in the header to view the PDF, or **Download résumé** at the bottom to save it.
+3. Select **Résumé** in the header or footer to open the PDF in a new tab using your browser’s PDF viewer.
 
 ### System Design
 

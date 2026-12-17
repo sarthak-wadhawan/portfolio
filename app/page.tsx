@@ -143,9 +143,9 @@ export default function Home() {
             <h2>Contact</h2>
             <a href={email}>sarthakwadhawan@gmail.com</a>
           </div>
-          <a className="download-link" href={resume} download="Sarthak_Wadhawan_Resume.pdf">
-            Résumé <Arrow />
-          </a>
+          <NewTabLink className="footer-resume-link" href={resume}>
+            Résumé <Arrow diagonal />
+          </NewTabLink>
         </footer>
       </main>
     </>

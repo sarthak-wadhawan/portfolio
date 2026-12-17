@@ -172,7 +172,7 @@ h2 {
   letter-spacing: -0.035em;
 }
 
-.project h3 svg, .download-link svg {
+.project h3 svg, .footer-resume-link svg {
   width: 17px;
   height: 17px;
   flex: none;
@@ -267,7 +267,7 @@ h2 {
 
 .footer a { color: var(--muted); }
 
-.download-link {
+.footer-resume-link {
   display: inline-flex;
   align-items: center;
   gap: 9px;
